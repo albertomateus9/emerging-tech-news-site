@@ -1,73 +1,64 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Emerging Tech News Site</title>
-  <meta name="description" content="Responsive multi-topic news prototype about AI, IoT, cloud, and digital transformation with theme toggle.">
+  <title>Site De Noticias De Tecnologias Emergentes</title>
+  <meta name="description" content="Portal responsivo sobre IA, IoT e transformacao digital com cards e alternancia de tema.">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body data-mode="news">
+<body data-mode="lab">
   <header>
     <div class="topbar">
-      <div class="brand"><span class="mark">I</span><span>Emerging Tech News Site</span></div>
-      <nav aria-label="Primary navigation">
-        <a href="#practice">Practice</a>
-        <a href="#output">Output</a>
-        <a href="#privacy">Data policy</a>
+      <div class="brand"><span class="mark">I</span><span>Site De Noticias De Tecnologias Emergentes</span></div>
+      <nav aria-label="Navegação principal">
+        <a href="#roteiro">Roteiro</a>
+        <a href="#pratica">Prática</a>
+        <a href="#dados">Dados</a>
       </nav>
-      <button class="ghost" id="themeToggle" type="button">Theme</button>
+      <button class="ghost" id="themeToggle" type="button">Contraste</button>
     </div>
     <section class="hero">
       <div class="hero-copy">
-        <h1>Publish a responsive technology news room.</h1>
-        <p>Browse synthetic articles about AI, IoT, cloud, and digital transformation with a saved theme preference.</p>
+        <p class="eyebrow">I-03 | Tecnologias Web</p>
+        <h1>Site De Noticias De Tecnologias Emergentes</h1>
+        <p>Portal responsivo sobre IA, IoT e transformacao digital com cards e alternancia de tema.</p>
         <div class="toolbar">
-          <a class="button" href="#practice">Start lab</a>
-          <button class="secondary" id="exportButton" type="button">Export report</button>
+          <a class="button" href="#pratica">Iniciar laboratório</a>
+          <button class="secondary" id="exportButton" type="button">Exportar relatório</button>
         </div>
       </div>
       <aside class="panel">
-        <h2>I-03 Snapshot</h2>
-        <p>Web Technologies | Intermediate</p>
-        <div class="grid">
-          <div class="metric"><strong>4</strong><span>topics</span></div>
-          <div class="metric"><strong>Theme</strong><span>saved</span></div>
-          <div class="metric"><strong>Filter</strong><span>ready</span></div>
-        </div>
+        <h2>Roteiro rápido</h2>
+        <div class="metric"><strong>1</strong><span>Problema</span></div>
+        <div class="metric"><strong>3</strong><span>Evidências</span></div>
+        <div class="metric"><strong>0</strong><span>Backend</span></div>
       </aside>
     </section>
   </header>
-
   <main>
-    <section id="practice">
-      <h2>Practice Surface</h2>
+    <section id="roteiro">
+      <h2>Roteiro da Aula</h2>
       <div class="grid" id="cards"></div>
     </section>
-
-    <section class="grid two" id="output">
+    <section class="grid two" id="pratica">
       <div class="panel">
-        <h2>Interactive Output</h2>
+        <h2>Superfície Interativa</h2>
         <div id="dynamicSurface"></div>
       </div>
       <div class="panel">
-        <h2>Progress</h2>
+        <h2>Critérios de Evidência</h2>
         <div id="progressList"></div>
       </div>
     </section>
-
-    <section class="panel" id="privacy">
-      <h2>Data Policy</h2>
-      <p>Educational project inspired by EETEPA Vilhena Alves. It is not an official institutional system and does not use real student data.</p>
-      <p>All demo content is synthetic and local. No form or metric is submitted to a backend.</p>
+    <section class="panel" id="dados">
+      <h2>Política de Dados</h2>
+      <p>Projeto educacional inspirado na EETEPA Vilhena Alves. Não é sistema oficial institucional e não usa dados reais de estudantes.</p>
+      <p>Todo conteúdo é sintético, local e seguro para portfólio público. Nenhum formulário é enviado para backend.</p>
     </section>
   </main>
-
-  <footer>
-    Technical Computing | Web Technologies | MIT License
-  </footer>
-
-  <script id="projectData" type="application/json">{"title":"Emerging Tech News Site","code":"I-03","discipline":"Web Technologies","notice":"Educational project inspired by EETEPA Vilhena Alves. It is not an official institutional system and does not use real student data.","features":[{"name":"DOM manipulation","score":72},{"name":"localStorage","score":76},{"name":"cards","score":80},{"name":"filters","score":84},{"name":"dark mode","score":88}],"headline":"Publish a responsive technology news room.","summary":"Browse synthetic articles about AI, IoT, cloud, and digital transformation with a saved theme preference.","cards":["AI in education","IoT labs","Cloud basics","Digital ethics"],"metrics":["4 topics","Theme saved","Filter ready"]}</script>
+  <footer>Tecnico Em Informatica | Tecnologias Web | Licença MIT</footer>
+  <script id="projectData" type="application/json">{"title":"Site De Noticias De Tecnologias Emergentes","code":"I-03","course":"Tecnico Em Informatica","discipline":"Tecnologias Web","description":"Portal responsivo sobre IA, IoT e transformacao digital com cards e alternancia de tema.","features":["planejamento da solução","organização visual","evidência local","apresentação em equipe"],"cards":["Missão guiada","Evidência local","Discussão em equipe","Melhoria incremental"]}</script>
   <script src="script.js"></script>
 </body>
 </html>
